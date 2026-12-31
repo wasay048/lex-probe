@@ -209,5 +209,5 @@ local/
 *.zip
 backend.zip
 frontend.zip
-config.bat
 node_modules
+config.bat
